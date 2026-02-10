@@ -1,6 +1,6 @@
 # Divine's Focus Board  Flutter `AlertDialog` Showcase
 
-A Flutter note-taking app that demonstrates **12 distinct `AlertDialog` constructor properties** across four dialogs. The app simulates a realistic **focus-session note board** — a productivity tool where students create, view, edit, and delete study notes — with every CRUD action surfaced through a purpose-built `AlertDialog` variant.
+A Flutter note-taking app that demonstrates **12 distinct `AlertDialog` constructor properties** across four dialogs. The app simulates a realistic **focus-session note board**  a productivity tool where students create, view, edit, and delete study notes with every CRUD action surfaced through a purpose-built `AlertDialog` variant.
 
 ---
 
