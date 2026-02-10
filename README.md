@@ -1,4 +1,4 @@
-# Divine's Focus Board — Flutter `AlertDialog` Showcase
+# Divine's Focus Board  Flutter `AlertDialog` Showcase
 
 A Flutter note-taking app that demonstrates **12 distinct `AlertDialog` constructor properties** across four dialogs. The app simulates a realistic **focus-session note board** — a productivity tool where students create, view, edit, and delete study notes — with every CRUD action surfaced through a purpose-built `AlertDialog` variant.
 
@@ -8,11 +8,14 @@ A Flutter note-taking app that demonstrates **12 distinct `AlertDialog` construc
 
 | Home Screen | Add Note Dialog | Note Detail Dialog |
 |:-----------:|:---------------:|:------------------:|
-| ![Home](screenshots/home.png) | ![Add](screenshots/add_note.png) | ![Detail](screenshots/note_detail.png) |
+| ![Home]![home screen](https://github.com/user-attachments/assets/a5a5c2a1-b0d3-4d92-9518-8f2eb6c4fa3e)
+ | ![Add](screenshots/![addtion note](https://github.com/user-attachments/assets/8141b677-2681-4a7d-be58-14ac19ee366c)
+
 
 | Edit Note Dialog | Delete Confirmation Dialog |
 |:----------------:|:-------------------------:|
-| ![Edit](screenshots/edit_note.png) | ![Delete](screenshots/delete_confirm.png) |
+| ![Edit](screenshots/![edit note](https://github.com/user-attachments/assets/d2fb40aa-c7a6-439a-a8c8-993f826af3c0)
+
 
 ---
 
@@ -25,7 +28,7 @@ The app mirrors a **student productivity board** — a simplified version of app
 | Add a study note | Add Note Dialog | Notion's quick-add modal |
 | Read note details | Note Detail Dialog | Google Keep's card preview |
 | Edit a note | Edit Note Dialog | Todoist's inline edit sheet |
-| Delete a note | Delete Confirmation Dialog | Gmail's "Delete forever?" prompt |
+| Delete a note | Delete Confirmation Dialog | Gmail's "Delete forever?" 
 
 Every property choice is justified by a production UX pattern (Fitts's Law, visual hierarchy, accessibility).
 
